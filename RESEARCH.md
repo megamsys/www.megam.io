@@ -22,7 +22,7 @@ and `RED_FLAGS.md`.
   Rio/OS.
 - Add the Megam YouTube channel to `/artifacts`:
   <https://www.youtube.com/channel/UC2ktYQ2-a9lG0X6VyS7AfBQ>.
-- Gate 6 should include playbooks similar to `~/Projects/usezombie/playbooks`.
+- Gate 6 should include playbooks similar to `~/Projects/agentsfleet/playbooks`.
 
 ## Local Repository and Branding
 
