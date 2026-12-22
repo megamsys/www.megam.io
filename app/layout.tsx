@@ -76,7 +76,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <nav className="docs-nav active-nav" aria-label="Active projects">
               <span className="nav-label">Active</span>
               <a href="https://cachekit.org">cachekit</a>
-              <a href="https://usezombie.com">usezombie</a>
+              <a href="https://agentsfleet.net">agentsfleet</a>
             </nav>
             <span className="nav-divider" aria-hidden="true" />
             <nav className="docs-nav" aria-label="Closed-project documentation">

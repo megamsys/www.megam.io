@@ -30,8 +30,8 @@ const activeProjects = [
     blurb: "Caching library for Rust."
   },
   {
-    href: "https://usezombie.com",
-    name: "usezombie.com",
+    href: "https://agentsfleet.net",
+    name: "agentsfleet.net",
     blurb: "Agents that wake up on a trigger."
   }
 ];
